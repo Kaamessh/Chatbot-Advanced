@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOXA — Chats</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app layout">
+      <!-- Sidebar -->
+      <aside class="sidebar" aria-label="App navigation">
+        <div class="brand">
+          <div class="brand-logo" aria-label="brand"></div>
+          <div class="brand-actions" aria-hidden="true">
+            <span class="icon">⋯</span>
+          </div>
+        </div>
+
+        <div class="search">
+          <input type="text" placeholder="Search" aria-label="Search" />
+        </div>
+
+        <div class="group">
+          <div class="group-title">Settings</div>
+          <nav class="menu">
+            <a class="menu-item active" href="#">My projects</a>
+            <a class="menu-item" href="#">Chats</a>
+            <a class="menu-item" href="#">Templates</a>
+            <a class="menu-item" href="#">Settings</a>
+            <a class="menu-item" href="#">Teams</a>
+          </nav>
+        </div>
+
+        <div class="group">
+          <div class="group-title">Chats</div>
+          <ul class="chat-list" role="list">
+            <li class="chat-list-item">Weekend Project Ideas</li>
+            <li class="chat-list-item">Future of Tech</li>
+            <li class="chat-list-item active">Pitch Deck Structure</li>
+            <li class="chat-list-item">AI Product Concepts</li>
+          </ul>
+        </div>
+
+        <div class="sidebar-footer">
+          <button class="update-btn" type="button">Update the plan</button>
+        </div>
+      </aside>
+
+      <!-- Main Chat Area -->
+      <main class="main xrio">
+        <header class="topbar">
+          <div class="topbar-title" aria-label="title"></div>
+          <div class="topbar-actions">
+            <button class="topbar-btn" title="Share" aria-label="Share">🔗</button>
+            <button class="topbar-btn" title="More" aria-label="More">⋯</button>
+          </div>
+        </header>
+
+        <section class="chat xrio-chat" aria-label="Conversation">
+          <div class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-title">CHAT</div>
+          </div>
+
+          <div id="messages" class="messages" aria-live="polite" aria-busy="false"></div>
+
+          <form id="chat-form" class="input-bar xrio-input" autocomplete="off">
+            <input
+              id="user-input"
+              type="text"
+              placeholder="What do you want to know?"
+              aria-label="Message"
+              required
+            />
+            <button id="send-btn" type="submit" aria-label="Send" class="play-btn">▶</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
